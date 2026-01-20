@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animated To-Do Alarm</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- animated background blobs -->
+    <div class="bg">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="container">
+      <h2>⏰ Smart To-Do Alarm</h2>
+
+      <div id="newtask">
+        <input type="text" placeholder="Enter a task" />
+        <input type="time" id="taskTime" />
+        <button id="push">Add</button>
+      </div>
+
+      <div id="tasks"></div>
+    </div>
+
+    <!-- Alarm -->
+    <audio id="alarmSound">
+      <source src="alarm.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
